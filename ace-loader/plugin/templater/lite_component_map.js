@@ -18,6 +18,16 @@ const smartvisionTag = {
   camera: {
     events: ['error'],
   },
+  xcomponent: {
+    atomic: true,
+    selfClosing: true,
+    uevents: ['load', 'destroy'],
+    attrs: {
+      type: {
+        enum: ['surface'],
+      },
+    },
+  },
   video: {
     events: [
       'prepared',
